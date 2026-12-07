@@ -84,6 +84,7 @@ Avanzatec · 2025 · 90 h
 <details open>
 <summary><b>🎧 Una rola al azar de mi playlist</b></summary>
 <br>
+<!-- ROLA:INICIO -->
 <div align="center">
   <a href="https://www.youtube.com/watch?v=7qdgPw0wyKY&amp;list=PLpzGOBU1_dehp64WuSjQ14PgfxTM0MPr-">
     <img width="320" src="https://img.youtube.com/vi/7qdgPw0wyKY/hqdefault.jpg" alt="Escuchar la playlist"/>

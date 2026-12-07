@@ -4,7 +4,7 @@ import urllib.request
 
 CELDA, PASO, X0, Y0, DUR = 12, 15, 30, 70, 18
 COLORES = {
-    "NONE": "#61ca24",
+    "NONE": "#1f2937",
     "FIRST_QUARTILE": "#0e4a5c",
     "SECOND_QUARTILE": "#0e7490",
     "THIRD_QUARTILE": "#22a7c9",
