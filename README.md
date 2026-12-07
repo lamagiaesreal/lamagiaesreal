@@ -86,11 +86,11 @@ Avanzatec · 2025 · 90 h
 <br>
 <!-- ROLA:INICIO -->
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=7qdgPw0wyKY&amp;list=PLpzGOBU1_dehp64WuSjQ14PgfxTM0MPr-">
-    <img width="320" src="https://img.youtube.com/vi/7qdgPw0wyKY/hqdefault.jpg" alt="Escuchar la playlist"/>
+  <a href="https://www.youtube.com/watch?v=roW62YNesJY&amp;list=PLpzGOBU1_dehp64WuSjQ14PgfxTM0MPr-">
+    <img width="320" src="https://img.youtube.com/vi/roW62YNesJY/hqdefault.jpg" alt="El Cuarteto de Nos - Cómo pasa el tiempo - Letra"/>
   </a>
   <br>
-  <b>Escuchar la playlist</b>
+  <b>El Cuarteto de Nos - Cómo pasa el tiempo - Letra</b>
 </div>
 <!-- ROLA:FIN -->
 
