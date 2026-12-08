@@ -86,11 +86,11 @@ Avanzatec · 2025 · 90 h
 <br>
 <!-- ROLA:INICIO -->
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=roW62YNesJY&amp;list=PLpzGOBU1_dehp64WuSjQ14PgfxTM0MPr-">
-    <img width="320" src="https://img.youtube.com/vi/roW62YNesJY/hqdefault.jpg" alt="El Cuarteto de Nos - Cómo pasa el tiempo - Letra"/>
+  <a href="https://www.youtube.com/watch?v=ChKqrwa7Ylw&amp;list=PLpzGOBU1_dehp64WuSjQ14PgfxTM0MPr-">
+    <img width="320" src="https://img.youtube.com/vi/ChKqrwa7Ylw/hqdefault.jpg" alt="Los Bunkers | Bailando Solo [video oficial]"/>
   </a>
   <br>
-  <b>El Cuarteto de Nos - Cómo pasa el tiempo - Letra</b>
+  <b>Los Bunkers | Bailando Solo [video oficial]</b>
 </div>
 <!-- ROLA:FIN -->
 
